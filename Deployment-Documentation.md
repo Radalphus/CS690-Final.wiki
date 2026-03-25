@@ -1,7 +1,7 @@
 # Deployment Documentation
 
 ## Requirements
-Requires .NET 8 SDK  
+Requires .NET 10 SDK  
 Download from: https://dotnet.microsoft.com/download
 
 ---
